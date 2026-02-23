@@ -1,0 +1,151 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* Navbar Styles */
+.navbar {
+    background-color: #0D7C66;
+    overflow: hidden;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.navbar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar li {
+    float: left;
+}
+
+.navbar li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.navbar li a:hover {
+    background-color: #ddd;
+    color: black;
+    opacity: 0.9;
+}
+
+/* Container Styles */
+.container {
+    text-align: center;
+    margin-top: 80px;
+    background-color: #FF9EAA;
+    width: 60%;
+    padding: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 10px;
+}
+
+/* Table Styles */
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+    border: 1px solid #fff;
+}
+
+th {
+    background-color: #fff;
+}
+
+/* Form Styles */
+.form-label {  
+    display: block;
+    margin-top: 20px;
+}
+
+.form-control {
+    display: block;
+    width: 300px;
+    margin: 10px auto;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+#registration-form, #login-form {
+    display: block;
+    justify-content: left;
+}
+
+input {
+    margin: 10px;
+    padding: 5px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+input[type="submit"] {
+    background-color: #FF5580;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #D80032;
+}
+
+.error-list {
+    color: red;
+}
+
+.invalid {
+    border: 2px solid red;
+}
+
+/* Button Styles */
+.button {
+    background-color: #FF5580;
+    border: none;
+    color: white;
+    padding: 5px 10px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 14px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.button:hover {
+    background-color: #D80032;
+}
+
+/* List Styles */
+#list {
+    list-style-type: none;
+    padding: 5px;
+}
+
+/* Descriptive Word Styling */
+.descriptive-word {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 20px;
+    color: #c1002d;
+}
