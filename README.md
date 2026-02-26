@@ -2,7 +2,7 @@
 
 Security-focused web application deployed on an Azure Virtual Machine implementing authentication, encryption, role-based access control, API integration, and comprehensive access logging.
 
-## Demo Video
+## Demo
 
 [https://youtu.be/Krno66EP8rs](https://youtu.be/Krno66EP8rs)
 
